@@ -1,0 +1,80 @@
+@font-face {
+    font-family: 'Simpson';
+    src: url(/fuente/Simpsonfont\ DEMO.otf);
+
+    font-family: 'mont';
+    src: url(/fuente/mont/Mont_Specimen.pdf);
+
+    font-family: 'quicksand';
+    src: url(/fuente/quicksand/Quicksand_Light.otf);
+}
+
+
+.productos {
+
+  padding: 2rem;
+  text-align: center;
+}
+
+.productos h2 {
+  margin-bottom: 2rem;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.carta {
+
+   
+  color: rgb(0, 0, 0);
+  padding: 10rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 .3rem 1rem rgba(0,0,0,0.3);
+  transition: transform 0.1s ease;
+}
+
+.carta:hover {
+  transform: scale(1.05);
+}
+
+.carta h3 {
+  margin: 0.5rem 0;
+}
+
+.carta p {
+  margin: 0.5rem 0 1rem;
+}
+
+.carta button {
+  padding: 0.5rem 1rem;
+  border: none;
+  background: #f7b6f1;
+  color: #ffffff;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.carta button:hover {
+  background: #f866ec;
+  color: #f7b6f1;
+}
+
+h2{
+    font-family: 'simpson';
+}
+
+h3{
+    font-family: 'mont';
+}
+
+p{
+font-family: 'quicksand';
+}
+
+img{
+    max-width: 50%;
+}

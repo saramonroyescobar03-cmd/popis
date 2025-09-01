@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D'Oh Make Up</title>
+  <link rel="stylesheet" href="colorsitos.css">
+</head>
+<body>
+    <header>
+        <div class="cont">
+            <h1 class="logo">
+                D´Oh Make Up
+            </h1>
+            <nav>
+                <a href="">Inicio</a>
+                <a href="">Sobre Nosotros</a>
+                <a href="">Nuestros Productos</a>
+                <a href="">Cotiza tu dinero</a>
+                <a href="">D´Oh Make Up unido a la ODS</a>
+                <a href="">Contactanos</a>
+            </nav>
+        </div>
+    </header>
+
+    
+<section id="Hero">
+                    <div class="CONTENEDOR LOLOL">
+                    <h1>
+                        De Springfield a tu tocador
+                    </h1>
+                    <div class="imagen"></div>
+                    </div>
+                </section>
+
+    <section id="Sobre Nosotros">
+<div class="otrocontenedorporquesi">
+
+        <div class="imagen-nosotros"></div>
+        <h2>Sobre Nosotros</h2>
+        <p>Somos un grupo de amigos que piensa que el maquillaje no es solo para verse bien, sino para sentirse increíble. Buscamos que todos cuiden su piel, subiendo el autoestima y demostrar que cualquiera puede brillar. <br>Esto es hecho por y para adolescentes, porque nadie entiende mejor lo que sientes que alguien como tú</p>
+</div>
+                <section class="nuestrosproductosyepii">
+                    <h2>Nuestros Productos</h2>
+                    <div class="carta">
+                        <h3>Pestaniñas</h3>
+                        <p>¡Haz resaltar tus pestañas!</p>
+                        <button>+Info</button>
+                    </div>
+                    <div class="carta">
+                        <h3>Gloss</h3>
+                        <p>Labios resplandecientes</p>
+                        <button>+Info</button>
+                    </div>
+                    <div class="carta">
+                        <h3>Labial</h3>
+                        <p>Deja marca con tus labios</p>
+                        <button>+Info</button>
+                    </div>
+                    <div class="carta">
+                        <h3>Polvos</h3>
+                        <p>Piel impecable</p>
+                        <button>+Info</button>
+                    </div>
+                    <div class="carta">
+                        <h3>Moñas</h3>
+                        <p>Muestra tu rostro recogiendo tu cabello</p>
+                        <button>+Info</button>
+                    </div>
+                    <div class="carta">
+                        <h3>Encrespador</h3>
+                        <p>Los ojos son las ventanas del alma</p>
+                        <button>+Info</button>
+                    </div>
+                    <div class="carta">
+                        <h3>Ganchos Para el Pelo</h3>
+                        <p>Tu pelo y tu contra el mundo</p>
+                        <button>+Info</button>
+                    </div>
+                </section>
+                <section class="Cotizador">
+                    <h3>COTIZA TUS PRODUCTOS</h3>
+
+                    <input type="text" id="cotizador-display" disabled>
+
+                    <div class="cotizador-botones">
+                        <button onclick="numero('7')">7</button>
+                        <button onclick="numero('8')">8</button>
+                        <button onclick="numero('9')">9</button>
+                        <button onclick="operador('/')">/</button>
+                        
+                        <button onclick="numero('4')">4</button>
+                        <button onclick="numero('5')">5</button>
+                        <button onclick="numero('6')">6</button>
+                        <button onclick="operador('*')">*</button>
+
+                        <button onclick="numero('1')">1</button>
+                        <button onclick="numero('2')">2</button>
+                        <button onclick="numero('3')">3</button>
+                        <button onclick="operador('-')">-</button>
+
+                        <button onclick="operador('0')">0</button>
+                        <button onclick="operador('.')">.</button>
+                        <button onclick="Borrador()">C</button>
+                        <button onclick="operador('+')">+</button>
+
+                        <button onclick="total()" id="total-ev">=</button>
+
+                    </div>
+
+                </section>
+
+
+            <script src="cotizador.js"></script>
+    </section>
+</body>
+</html>
